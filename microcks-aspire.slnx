@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="microcks-aspire.ApiService/microcks-aspire.ApiService.csproj" />
+  <Project Path="microcks-aspire.AppHost/microcks-aspire.AppHost.csproj" />
+  <Project Path="microcks-aspire.ServiceDefaults/microcks-aspire.ServiceDefaults.csproj" />
+  <Project Path="microcks-aspire.Web/microcks-aspire.Web.csproj" />
+</Solution>
